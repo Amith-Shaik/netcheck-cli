@@ -1,0 +1,5 @@
+Timestamp_UTC,Target,Resolved_IP,ICMP_Status,Avg_Latency,Open_Ports,SSL_Expiry
+2026-12-02 07:52:10,127.0.0.1,127.0.0.1,UP,0 ms,None,N/A
+2026-12-02 07:52:12,8.8.8.8,8.8.8.8,UP,31 ms,"53/DNS, 443/HTTPS",N/A (IP target)
+2026-12-02 07:52:15,google.com,142.251.223.238,UP,32 ms,"80/HTTP, 443/HTTPS",55 days
+2026-12-02 07:52:18,github.com,135.235.149.144,UP,42 ms,"22/SSH, 80/HTTP, 443/HTTPS",56 days
